@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:4
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Italiano",DEFAULT=YES,AUTOSELECT=YES,URI="https://live2.eu-north-1a.cf.dmcdn.net/sec2(GDgVdYdO6ZiMPuWboo2UkuGFnz1Nxa-C8cI8VM-wdwiTwKG5Dx3kJL1roWNx-YogZKAlljF_YaNz2LkkWeB8ssdGRiKeOUbTDKIMc-gnKK7QqjdxJGXCmCX20RCdgkjt5MqPVaUm_4FDb_ycTrZj-HNJkSWbtG4-BiK0QV15rJ_AIPf1yHSjZWcvx2f_-ddTSEGL1KY6uz_75Tk_Kp4bRA)/cloud/002/3/xa0aoxk/d/live-aac-128.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Italiano",DEFAULT=YES,AUTOSELECT=YES,URI="https://live2.eu-north-1a.cf.dmcdn.net/sec2(AzDWr3pGqvfNQSuUi-2FRQtceDYSLiYFylKkeSGTaQ2FYHJnW7Kl11AfEyuVnf5fdPrFL1wX2SAuWrqxfq8tkcUkVw4yczwnwrrMXHQYxxeUQhZm6SSjz9SFODSYWTUNHvov5Dx7laENxG-iUjmMdUgdJQvOYxDkbVc6DOEjeYFBrsFZdot4tPHeVjmT6A2CjOcadTZXnq1GGkwm0LDKDQ)/cloud/002/3/xa0aoxk/d/live-aac-128.m3u8"
 #EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720,AUDIO="audio"
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(GDgVdYdO6ZiMPuWboo2UkuGFnz1Nxa-C8cI8VM-wdwiTwKG5Dx3kJL1roWNx-YogZKAlljF_YaNz2LkkWeB8ssdGRiKeOUbTDKIMc-gnKK7QqjdxJGXCmCX20RCdgkjt5MqPVaUm_4FDb_ycTrZj-HNJkSWbtG4-BiK0QV15rJ_AIPf1yHSjZWcvx2f_-ddTSEGL1KY6uz_75Tk_Kp4bRA)/cloud/002/3/xa0aoxk/d/live-h264-720.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(AzDWr3pGqvfNQSuUi-2FRQtceDYSLiYFylKkeSGTaQ2FYHJnW7Kl11AfEyuVnf5fdPrFL1wX2SAuWrqxfq8tkcUkVw4yczwnwrrMXHQYxxeUQhZm6SSjz9SFODSYWTUNHvov5Dx7laENxG-iUjmMdUgdJQvOYxDkbVc6DOEjeYFBrsFZdot4tPHeVjmT6A2CjOcadTZXnq1GGkwm0LDKDQ)/cloud/002/3/xa0aoxk/d/live-h264-720.m3u8
