@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:4
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Italiano",DEFAULT=YES,AUTOSELECT=YES,URI="https://live2.eu-north-1b.cf.dmcdn.net/sec2(Mhc5_fCew4oj_Ug0u3IiTeoqHOPOXUM13vOAJcXFH2kbPczk4dbUpgGxq1lwhyOaHIQ3_jbFTafKHhWJhD0J4cBLqIWNbp9HuAfJ_Uvq4BAv2Iuyx6RMjOtJ4goEw9SYVqbhw-txexVMoOTXW3yHlHidy09keuCWnjbBwnq2dxWzNBDVWkbf1bf7SRybUnD8JsEQoiwJVbTDcJa_fSwx9A)/cloud/007/3/x893du6/d/live-aac-128.m3u8"
-#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=848x477,AUDIO="audio"
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Mhc5_fCew4oj_Ug0u3IiTeoqHOPOXUM13vOAJcXFH2kbPczk4dbUpgGxq1lwhyOaHIQ3_jbFTafKHhWJhD0J4cBLqIWNbp9HuAfJ_Uvq4BAv2Iuyx6RMjOtJ4goEw9SYVqbhw-txexVMoOTXW3yHlHidy09keuCWnjbBwnq2dxWzNBDVWkbf1bf7SRybUnD8JsEQoiwJVbTDcJa_fSwx9A)/cloud/007/3/x893du6/d/live-h264-480.m3u8
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Italiano",DEFAULT=YES,AUTOSELECT=YES,URI="https://live2.eu-north-1b.cf.dmcdn.net/sec2(irLLiLVhFEY9klb4Pn65wzKureyiqHCpgoTkR5gdJlLA8G1xIchYlJKoV1Wg9sMq098b0rddUglG67jsNJ0BD9n8VN_3OomIlXx8t_rV6OV8MxVpVpCEIHaUUGt081xc3kLUdQqKOuJNm2DZ2unq2fVv6k9BsgoHjxgmRlkUbPrLsCCiMdhC3amDJUz_1wzTe38eyN0I9UWtgJSc2LatQA)/cloud/007/3/x893du6/d/live-aac-128.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720,AUDIO="audio"
+https://live2.eu-north-1b.cf.dmcdn.net/sec2(irLLiLVhFEY9klb4Pn65wzKureyiqHCpgoTkR5gdJlLA8G1xIchYlJKoV1Wg9sMq098b0rddUglG67jsNJ0BD9n8VN_3OomIlXx8t_rV6OV8MxVpVpCEIHaUUGt081xc3kLUdQqKOuJNm2DZ2unq2fVv6k9BsgoHjxgmRlkUbPrLsCCiMdhC3amDJUz_1wzTe38eyN0I9UWtgJSc2LatQA)/cloud/007/3/x893du6/d/live-h264-720.m3u8
